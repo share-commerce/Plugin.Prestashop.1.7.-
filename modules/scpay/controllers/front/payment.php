@@ -36,6 +36,8 @@ class SCPayPaymentModuleFrontController extends ModuleFrontController{
             'CustAddressState' => '',
             'CustAddressCity' => $address->city,
             'RedirectUrl' => ( isset($_SERVER['HTTPS'])  ? 'https' : 'http' ).'://'.$_SERVER['HTTP_HOST'].__PS_BASE_URI__.'index.php?fc=module&module=scpay&controller=validation',
+            'Versioning' => 7,
+            'PaymentMethod' => '',
         );
 
 		// create sign
